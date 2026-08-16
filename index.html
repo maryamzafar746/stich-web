@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400&amp;family=Work+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-highest": "#e4e2e1",
+              "on-secondary-container": "#636451",
+              "primary-container": "#013220",
+              "surface-tint": "#3b6751",
+              "error-container": "#ffdad6",
+              "surface-bright": "#fcf9f8",
+              "on-error-container": "#93000a",
+              "on-surface": "#1b1c1c",
+              "surface-container-low": "#f6f3f2",
+              "on-error": "#ffffff",
+              "secondary-fixed-dim": "#c8c8b0",
+              "surface": "#fcf9f8",
+              "on-tertiary-container": "#8f9395",
+              "on-tertiary-fixed-variant": "#434749",
+              "outline-variant": "#c1c8c2",
+              "on-primary-container": "#6f9c84",
+              "on-secondary-fixed-variant": "#474836",
+              "primary-fixed-dim": "#a2d1b7",
+              "surface-container-high": "#eae7e7",
+              "secondary": "#5e604d",
+              "outline": "#717973",
+              "on-secondary": "#ffffff",
+              "error": "#ba1a1a",
+              "tertiary": "#131719",
+              "primary": "#001b0f",
+              "on-primary": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "on-primary-fixed-variant": "#234f3b",
+              "on-background": "#1b1c1c",
+              "on-tertiary-fixed": "#181c1e",
+              "on-primary-fixed": "#002113",
+              "secondary-fixed": "#e4e4cc",
+              "inverse-surface": "#303030",
+              "secondary-container": "#e1e1c9",
+              "surface-dim": "#dcd9d9",
+              "surface-container-lowest": "#ffffff",
+              "background": "#fcf9f8",
+              "inverse-on-surface": "#f3f0f0",
+              "primary-fixed": "#bdedd2",
+              "on-surface-variant": "#414943",
+              "inverse-primary": "#a2d1b7",
+              "tertiary-container": "#272c2e",
+              "tertiary-fixed-dim": "#c3c7c9",
+              "surface-container": "#f0eded",
+              "on-secondary-fixed": "#1b1d0e",
+              "surface-variant": "#e4e2e1",
+              "tertiary-fixed": "#dfe3e5"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Work Sans"],
+              "label": ["Work Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .tonal-shift-bottom {
+        box-shadow: 0 4px 30px -10px rgba(0, 27, 15, 0.05);
+      }
+      .chrome-gradient {
+        background: linear-gradient(135deg, #001b0f 0%, #013220 100%);
+      }
+      .glass-hud {
+        background: rgba(252, 249, 248, 0.7);
+        backdrop-filter: blur(24px);
+      }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fcf9f8]/70 dark:bg-[#001b0f]/70 backdrop-blur-md tonal-shift-bottom">
+<div class="flex justify-between items-center px-8 py-6 max-w-screen-2xl mx-auto">
+<span class="text-2xl font-serif italic tracking-tighter text-[#001b0f] dark:text-[#fcf9f8]">The Heritage Collective</span>
+<div class="hidden md:flex items-center space-x-12">
+<a class="font-serif tracking-tight font-light text-[#001b0f] dark:text-[#fcf9f8] border-b border-[#001b0f] dark:border-[#fcf9f8] pb-1" href="#">The Collection</a>
+<a class="font-serif tracking-tight font-light text-[#001b0f]/60 dark:text-[#fcf9f8]/60 hover:text-[#001b0f] dark:hover:text-[#fcf9f8] transition-colors" href="#">The Experience</a>
+<a class="font-serif tracking-tight font-light text-[#001b0f]/60 dark:text-[#fcf9f8]/60 hover:text-[#001b0f] dark:hover:text-[#fcf9f8] transition-colors" href="#">Our Story</a>
+<a class="font-serif tracking-tight font-light text-[#001b0f]/60 dark:text-[#fcf9f8]/60 hover:text-[#001b0f] dark:hover:text-[#fcf9f8] transition-colors" href="#">Registry</a>
+</div>
+<button class="chrome-gradient text-on-primary px-6 py-3 font-label text-sm uppercase tracking-widest hover:opacity-80 transition-opacity duration-300">
+                Book a Drive
+            </button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen w-full flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Vintage Porsche 356" class="w-full h-full object-cover" data-alt="Stunning vintage silver Porsche 356 convertible parked on a winding coastal road at sunset, deep shadows, warm golden hour light reflecting on polished chrome." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-l7HaNIiKHnkJVVt-Rdv-sREch-BQqqjx7H3cyeiRrFQWfZHeqrrnGc9LblTFHwYXYTDg4o42C3k5ZzogydIru0Pkx0_1wuxyCedlKHXCCHpauXhPPLYwwuClB1qir-p5AfLZ86OfVgji3-CNm2t2wHkLslivO7Ny8-8F2Ph5DTmLU9TYZoMtU77N20Td8PXROePXvWh8lcA4sN7j2XBxQDzIcXnpQD9X7vEAf46IOpAx_smYc9283eLA9dr1h5x30FqYQvaFwL4E"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary/40 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-screen-2xl mx-auto px-8 w-full">
+<div class="max-w-2xl">
+<h1 class="font-headline text-8xl md:text-9xl text-surface-bright leading-none tracking-tighter mb-8 opacity-90">
+                        Drive a <br/><span class="italic">Legend</span>
+</h1>
+<p class="font-body text-xl text-surface-bright/80 mb-10 max-w-md leading-relaxed">
+                        Curated vintage automotive icons for the modern enthusiast. Experience the soul of the road through the steering wheel of history.
+                    </p>
+<button class="chrome-gradient text-on-primary px-10 py-5 font-label text-md uppercase tracking-[0.2em] hover:opacity-90 transition-all">
+                        Browse the Collection
+                    </button>
+</div>
+</div>
+</section>
+<!-- The Collection (Editorial Layout) -->
+<section class="py-32 px-8 max-w-screen-2xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-baseline mb-24">
+<h2 class="font-headline text-6xl text-primary tracking-tight">The Collection</h2>
+<span class="font-label text-sm uppercase tracking-widest text-outline py-4 md:py-0">Available for Selection • Autumn 2024</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-16">
+<!-- Featured Car 1 -->
+<div class="md:col-span-8 group">
+<div class="relative overflow-hidden bg-surface-container-highest aspect-[16/9]">
+<img alt="Vintage Jaguar E-Type" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Side profile of a classic 1960s Jaguar E-Type in British Racing Green, studio lighting, deep contrasts, emphasizing aerodynamic curves." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKn-T9C-y-b0PRLNNCJwnY9o7UAj8TbcrA4Y-EAVWfsiscN6apX9NMDo8w5suwEDSjeAJZ73WZhujT1_--J1eZCaGrK1nHDsIVKZL08J_FLsQRIYdg_iZ0ot6L0I9MxSmSPK_awkz4E0Z3QAT1SpcADFDWWYFeIxEHyF1t5_s2bFgcrTLGBf50cytyvrVj0gA8hQ4cXkglR2wCQQrqay0qbkkSe-xSCgheq2Lfa3OrdaDGu6JclFhQbLJqDpsRocTZmxgFt7N4G1C9"/>
+<!-- Specification HUD -->
+<div class="absolute bottom-6 left-6 flex space-x-4">
+<div class="glass-hud px-4 py-2 flex flex-col">
+<span class="font-label text-[10px] uppercase tracking-widest text-primary/60">Engine</span>
+<span class="font-label text-xs font-semibold text-primary">4.2L STRAIGHT-SIX</span>
+</div>
+<div class="glass-hud px-4 py-2 flex flex-col">
+<span class="font-label text-[10px] uppercase tracking-widest text-primary/60">Year</span>
+<span class="font-label text-xs font-semibold text-primary">1961</span>
+</div>
+</div>
+</div>
+<div class="mt-8 flex justify-between items-start">
+<div>
+<h3 class="font-headline text-3xl text-primary mb-2">Jaguar E-Type Series I</h3>
+<p class="font-body text-outline max-w-sm">Often cited as the most beautiful car ever made. A masterpiece of British engineering and style.</p>
+</div>
+<span class="font-label text-sm uppercase tracking-tighter border-b border-primary/20 pb-1 mt-2">Details</span>
+</div>
+</div>
+<!-- Car 2 -->
+<div class="md:col-span-4 group mt-12 md:mt-24">
+<div class="relative overflow-hidden bg-surface-container-highest aspect-[4/5]">
+<img alt="Ford Mustang" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Front view of a 1967 Ford Mustang Fastback in midnight blue, dramatic lighting highlights the chrome grille and iconic badge." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVrAJf6nAZbLap_gn10IwqC0RoMILujingJ4Sw8tO7kHn-IZW5bH_QNHC1_zB42ay_LO1JneLsxnwDBqGA95BvHPjzLUKVAige08T2ybTdksvEnlxv2aqJak7wqQ2OhlKKggd2lEhHbgAv8tsslfAQsjw74wFJtb-SdonMRorss6VtDIB2fGmHHbCieZU6cTlhv7qKT1fCOplDetx8hQ1Cl3v8oNbDanVEU5EhKrFMYJ6pyrm2mZyBbvJWJ3ps4uUMaTtAGWmnykMA"/>
+<div class="absolute bottom-6 left-6">
+<div class="glass-hud px-4 py-2 flex flex-col">
+<span class="font-label text-[10px] uppercase tracking-widest text-primary/60">Class</span>
+<span class="font-label text-xs font-semibold text-primary">AMERICAN MUSCLE</span>
+</div>
+</div>
+</div>
+<div class="mt-8">
+<h3 class="font-headline text-2xl text-primary mb-2">1967 Mustang Fastback</h3>
+<p class="font-body text-outline">The definitive roar of the sixties. Finished in deep midnight blue with parchment leather.</p>
+</div>
+</div>
+<!-- Car 3 -->
+<div class="md:col-span-5 group">
+<div class="relative overflow-hidden bg-surface-container-highest aspect-square">
+<img alt="Vintage Land Rover" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Vintage Land Rover Defender Series II in sage green, driving through a misty pine forest road, rugged and atmospheric lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCCXHpWrNhttj1WITQSxATlecEWbK6IyNSuqldKStAZ1xlPS6zMCYdvTf5oIaJNL1iMGHFVU1lNdUp4vMSG3WefL4wDpPkBMU5dS8QN656NxCwOjPwZJ7kn4Kmnw4uTRcRVssQIBs0OYzjbEbwqga04rSMGD_b4olrpUxkusNS5XnTpzfdkgM5olLRiHTVH-t2eWW-Dw68IkQARzlL8p9SMDFICb-QEkQlrF61oxgP0U8ulutZtmJO-6fTqPw6_SFHQoe5a4wmQ5_9"/>
+<div class="absolute bottom-6 left-6">
+<div class="glass-hud px-4 py-2 flex flex-col">
+<span class="font-label text-[10px] uppercase tracking-widest text-primary/60">Drive</span>
+<span class="font-label text-xs font-semibold text-primary">MANUAL 4X4</span>
+</div>
+</div>
+</div>
+<div class="mt-8">
+<h3 class="font-headline text-2xl text-primary mb-2">Land Rover Series IIA</h3>
+<p class="font-body text-outline">Utility meets timeless design. Perfect for coastal exploration or rural retreats.</p>
+</div>
+</div>
+<!-- Editorial Block -->
+<div class="md:col-span-7 flex items-center justify-center p-12 bg-surface-container-low">
+<div class="max-w-md text-center">
+<span class="material-symbols-outlined text-primary text-5xl mb-6">auto_awesome</span>
+<h3 class="font-headline text-4xl text-primary mb-6">The Art of the Journey</h3>
+<p class="font-body text-on-surface-variant leading-relaxed mb-8">
+                            We don't just rent cars; we preserve moments. Every vehicle in our fleet is mechanically perfected and aesthetically restored to its original glory.
+                        </p>
+<a class="font-label text-sm uppercase tracking-[0.2em] text-primary border-b border-primary/40 pb-2" href="#">View Full Inventory</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Us (Asymmetric Bento) -->
+<section class="bg-primary text-surface py-32 overflow-hidden">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<div class="md:col-span-5 mb-16 md:mb-0">
+<h2 class="font-headline text-6xl leading-tight mb-8">Redefining the <br/><span class="italic">Grand Tour</span></h2>
+<p class="font-body text-surface/70 text-lg max-w-sm mb-12">
+                            Our white-glove service ensures that your only focus is the road ahead. From the first turn of the key to the final return.
+                        </p>
+<div class="flex flex-col space-y-8">
+<div class="flex items-start gap-6">
+<span class="material-symbols-outlined text-primary-fixed text-3xl">verified_user</span>
+<div>
+<h4 class="font-label text-sm uppercase tracking-widest mb-2">Bespoke Concierge</h4>
+<p class="text-surface/60 text-sm">Personalized route planning and premium hospitality recommendations for your drive.</p>
+</div>
+</div>
+<div class="flex items-start gap-6">
+<span class="material-symbols-outlined text-primary-fixed text-3xl">support_agent</span>
+<div>
+<h4 class="font-label text-sm uppercase tracking-widest mb-2">Elite Roadside Support</h4>
+<p class="text-surface/60 text-sm">Dedicated vintage specialists on standby 24/7, wherever the journey takes you.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="md:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="bg-primary-container p-8 h-80 flex flex-col justify-end">
+<span class="material-symbols-outlined text-surface-tint text-4xl mb-4">history_edu</span>
+<h3 class="font-headline text-2xl mb-2">Authentic Experience</h3>
+<p class="text-surface/60 text-sm">No modern modifications. Pure mechanical connection between man and machine.</p>
+</div>
+<div class="bg-primary-container p-8 h-80 flex flex-col justify-end">
+<span class="material-symbols-outlined text-surface-tint text-4xl mb-4">hotel_class</span>
+<h3 class="font-headline text-2xl mb-2">White-Glove Delivery</h3>
+<p class="text-surface/60 text-sm">Your vehicle delivered to your doorstep, airport, or hotel, detailed and ready.</p>
+</div>
+<div class="md:col-span-2 bg-primary-container overflow-hidden h-96 relative">
+<img alt="Cockpit Detail" class="w-full h-full object-cover opacity-50" data-alt="Extreme close-up of a vintage leather car interior, focusing on the chrome-rimmed gauges and wooden steering wheel, warm moody lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrkG16hYcFm3OMScscvF7ZT5L2A8-3INWr2jT6D-EZ7DFMcWLcgJ5y2RE42Mlacbwr-wayr720085hu_KD0I3DpNmNfQ7AVFvL-BV_NVarOZIdiG-kIa8FFHlRCKqriAmO27BQ34GThCs9rplhVK4tKkIjOI1-o5iq6lG7QUqu8lzrXAE8nGGUgnKtNE3GSJeKAcNjDU7PoCaw6brqNe0sIf9LC38Gg8D3eGW0bmdGRV-mpR58PuyGoMIjrGlIIvE5U2JHOLsqJdH2"/>
+<div class="absolute inset-0 p-12 flex flex-col justify-end">
+<h3 class="font-headline text-3xl mb-4">Mechanically Mastered</h3>
+<p class="text-surface/80 max-w-md">Our in-house master technicians spend over 200 hours a year on each vehicle, ensuring reliability meets heritage.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Registry -->
+<section class="py-32 px-8 bg-surface-container-low">
+<div class="max-w-4xl mx-auto text-center">
+<span class="font-label text-xs uppercase tracking-[0.3em] text-outline block mb-6">The Inner Circle</span>
+<h2 class="font-headline text-5xl text-primary mb-8">Join the Registry</h2>
+<p class="font-body text-on-surface-variant mb-12 text-lg">Be the first to know about new additions to the collection and exclusive driving events.</p>
+<form class="flex flex-col md:flex-row gap-4 max-w-xl mx-auto">
+<input class="flex-1 bg-surface-container-lowest border-b border-outline-variant outline-none px-6 py-4 font-body focus:border-primary transition-colors" placeholder="Email Address" type="email"/>
+<button class="chrome-gradient text-on-primary px-12 py-4 font-label text-sm uppercase tracking-widest hover:opacity-90">Subscribe</button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-[#001b0f]/10 dark:border-[#fcf9f8]/10 bg-[#fcf9f8] dark:bg-[#001b0f]">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 w-full max-w-screen-2xl mx-auto">
+<div class="mb-8 md:mb-0">
+<span class="font-serif text-lg text-[#001b0f] dark:text-[#fcf9f8]">The Heritage Collective</span>
+<p class="font-sans text-xs tracking-widest uppercase opacity-60 mt-2">Curators of Motion</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8 mb-8 md:mb-0">
+<a class="font-sans text-xs tracking-widest uppercase text-[#001b0f] dark:text-[#fcf9f8] opacity-70 hover:opacity-100 transition-all" href="#">Terms of Service</a>
+<a class="font-sans text-xs tracking-widest uppercase text-[#001b0f] dark:text-[#fcf9f8] opacity-70 hover:opacity-100 transition-all" href="#">Privacy Policy</a>
+<a class="font-sans text-xs tracking-widest uppercase text-[#001b0f] dark:text-[#fcf9f8] opacity-70 hover:opacity-100 transition-all" href="#">Car Care Guide</a>
+<a class="font-sans text-xs tracking-widest uppercase text-[#001b0f] dark:text-[#fcf9f8] opacity-70 hover:opacity-100 transition-all underline" href="#">Contact Us</a>
+</div>
+<span class="font-sans text-xs tracking-widest uppercase text-[#001b0f]/60 dark:text-[#fcf9f8]/60">© 2024 The Heritage Collective. All rights reserved.</span>
+</div>
+</footer>
+</body></html>
